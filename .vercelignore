@@ -1,0 +1,14 @@
+# 只上传运行时需要的文件，其余留在本地
+# （不会删除本地文件，仅控制上传内容）
+
+tools/
+shots/
+.workbuddy/
+raw_pdf.txt
+questions.json
+data/questions.json
+report.json
+test-report.json
+README.md
+*.py
+*.mjs

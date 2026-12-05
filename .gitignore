@@ -1,0 +1,19 @@
+# 仅用于开发/解析的中间文件，不进仓库（也不会随站点发布）
+raw_pdf.txt
+questions.json
+data/questions.json
+report.json
+test-report.json
+shots/
+
+# 工具与编辑器
+.workbuddy/
+.vercel/
+node_modules/
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
